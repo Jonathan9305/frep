@@ -1,1 +1,2 @@
 hello, i am jonathan, tybca student
+i am learning git and github on oracle vm
